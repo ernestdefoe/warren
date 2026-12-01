@@ -135,10 +135,7 @@ function aboutCard() {
          * they are welcome and then refusing them.
          */}
         {app.forum.attribute('canStartDiscussion') ? (
-          <Button
-            className="Button Button--primary Warren-about-cta"
-            onclick={() => app.composer.load(() => import('flarum/forum/components/DiscussionComposer'), { user: app.session.user })}
-          >
+          <Button className="Button Button--primary Warren-about-cta" onclick={startDiscussion}>
             <Icon name="fas fa-plus" />
             {app.translator.trans('ernestdefoe-warren.forum.rail.create')}
           </Button>
@@ -146,6 +143,16 @@ function aboutCard() {
       </div>
     </div>
   );
+}
+
+/**
+ * Opens a new discussion the way core's own Start a Discussion button does.
+ *
+ * load() only puts the form into the composer; on its own it never opens it,
+ * so the click must show() it too.
+ */
+function startDiscussion() {
+  app.composer.load(() => import('flarum/forum/components/DiscussionComposer'), { user: app.session.user }).then(() => app.composer.show());
 }
 
 function formatCount(value) {
