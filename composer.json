@@ -47,7 +47,13 @@
                 "name": "fas fa-arrow-up",
                 "backgroundColor": "#D93A00",
                 "color": "#fff"
-            }
+            },
+            "optional-dependencies": [
+                "fof/gamification",
+                "flarum/mentions",
+                "flarum/tags",
+                "fof/upload"
+            ]
         }
     },
     "support": {
