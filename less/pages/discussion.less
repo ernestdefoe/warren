@@ -26,7 +26,7 @@
 }
 
 [data-warren] .DiscussionHero-items {
-  text-align: left;
+  text-align: start;
 }
 
 [data-warren] .DiscussionHero .DiscussionHero-title {
@@ -35,13 +35,13 @@
   font-weight: 600;
   line-height: 1.25;
   color: var(--wr-ink);
-  text-align: left;
+  text-align: start;
   text-wrap: balance;
 }
 
 [data-warren] .DiscussionHero .item-tags {
   margin-bottom: 8px;
-  text-align: left;
+  text-align: start;
 }
 
 // -- The stream -------------------------------------------------------------
@@ -146,7 +146,7 @@
 }
 
 [data-warren] .Post-body blockquote {
-  border-left: 3px solid var(--wr-line-strong);
+  border-inline-start: 3px solid var(--wr-line-strong);
   color: var(--wr-ink-dim);
 }
 
@@ -249,13 +249,13 @@
 // a border is exactly as tall as the post it belongs to, including a post that
 // grows when an image finishes loading, which a fixed-height decoration is not.
 [data-warren] .PostStream-item.Warren-threaded {
-  margin-left: calc(var(--wr-depth, 0) * 24px);
-  padding-left: 16px;
-  border-left: 2px solid var(--wr-line);
+  margin-inline-start: calc(var(--wr-depth, 0) * 24px);
+  padding-inline-start: 16px;
+  border-inline-start: 2px solid var(--wr-line);
 }
 
 [data-warren] .PostStream-item.Warren-threaded:hover {
-  border-left-color: var(--wr-line-strong);
+  border-inline-start-color: var(--wr-line-strong);
 }
 
 /*

@@ -47,8 +47,8 @@
      * on, and the button jumps sideways the moment it is used.
      */
     position: relative;
-    border-left: 1px solid var(--wr-line);
-    padding-left: var(--wr-gap);
+    border-inline-start: 1px solid var(--wr-line);
+    padding-inline-start: var(--wr-gap);
   }
 
   .Page-container {
@@ -161,7 +161,7 @@
    * -17px is the border (-1) less half the button (16), which centres it on
    * the rule.
    */
-  left: -17px;
+  inset-inline-start: -17px;
   top: 2px;
 
   display: inline-flex;
